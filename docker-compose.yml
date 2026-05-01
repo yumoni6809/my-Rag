@@ -6,6 +6,9 @@ services:
       - "6333:6333"
     volumes:
       - qdrant_data:/qdrant/storage
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
 
   rag-api:
     build: .
@@ -19,6 +22,9 @@ services:
     depends_on:
       - qdrant
     restart: unless-stopped
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
 
 volumes:
   qdrant_data:
