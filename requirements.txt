@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+qdrant-client
+sentence-transformers
+GitPython
+python-dotenv
+python-frontmatter
+markdown-it-py
+pydantic
